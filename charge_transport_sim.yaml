@@ -1,0 +1,32 @@
+simulation:
+  rep_total: 10
+  vary: "T" # "L" or "T"
+
+sweeps:
+  T: { start: 200, step: 200, end: 200 }
+  L: { start: 100, step: 50, end: 100 }
+  Ea: { start: 0.01, step: 0.03, end: 0.01 }
+  Ef: { start: -0.8, step: 0.02, end: -0.8 }
+  w: { start: 0, step: 1, end: 0 }
+
+walk:
+  lattice_nm: 1.0
+  start_xyz: [0, 0, 0]
+  max_steps: 5000000 # used when recombination is disabled
+
+energy:
+  mean_eV: 0.0
+  sigma_eV: 0.1
+  seed: 3
+
+recombination:
+  enabled: false
+  k_rec: 0.0 # 1/s, only used if enabled
+
+output:
+  data_dir: "Data"
+  raw_dir: "RawData"
+  save_raw: false
+
+random:
+  seed_base: 3

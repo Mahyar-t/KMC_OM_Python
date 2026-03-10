@@ -1,0 +1,7 @@
+numpy
+pyyaml
+tqdm
+pandas
+fastapi
+uvicorn
+websockets
